@@ -19,11 +19,11 @@ More information on configuration can be found on the [Wiki](https://docs.skiesd
 4. Configure the mods settings in the `./config/cobblemonxplock/` folder.
 
 ## Commands/Permissions
-| Command             | Description                                                        | Permission            |
-|---------------------|--------------------------------------------------------------------|-----------------------|
-| /xplock give <slot> | Lock/unlock XP gaining for the Pokemon in the specified party slot | xplock.command.base   |
-| /xplock reload      | Reload the Mod                                                     | xplock.command.reload |
-| /xplock debug       | Toggle the debug mode for more insight into errors                 | xplock.command.debug  |
+| Command        | Description                                                        | Permission            |
+|----------------|--------------------------------------------------------------------|-----------------------|
+| /xplock <slot> | Lock/unlock XP gaining for the Pokemon in the specified party slot | xplock.command.base   |
+| /xplock reload | Reload the Mod                                                     | xplock.command.reload |
+| /xplock debug  | Toggle the debug mode for more insight into errors                 | xplock.command.debug  |
 
 ## Planned Features
 - Need suggestions!
