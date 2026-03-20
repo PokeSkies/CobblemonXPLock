@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblemonxplock",
+  "version": "${version}",
+  "name": "CobblemonXPLock",
+  "description": "Template mod for PokeSkies",
+  "authors": [
+    "AmoAster",
+    "Stampede"
+  ],
+  "entrypoints": {
+    "main": [
+      "com.pokeskies.cobblemonxplock.CobblemonXPLock"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.1"
+  },
+  "mixins": ["cobblemonxplock.mixins.json"],
+  "accessWidener": "cobblemonxplock.accesswidener"
+}
