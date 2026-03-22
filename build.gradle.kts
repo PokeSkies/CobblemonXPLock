@@ -81,7 +81,9 @@ dependencies {
     })
 
     // PermissionsAPI
-    modImplementation("me.lucko:fabric-permissions-api:0.3.1")
+    modImplementation("me.lucko:fabric-permissions-api:0.3.1")?.let {
+        include(it)
+    }
 
     // Cobblemon
     modImplementation("com.cobblemon:fabric:1.7.2+1.21.1")
